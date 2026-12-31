@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <style>
+    .title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 96px;
+      font-weight: 700;
+      letter-spacing: 24px;
+      fill: #57606a;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      fill: #8c959f;
+    }
+  </style>
+  <text x="50%" y="220" text-anchor="middle" dominant-baseline="middle" class="title" dx="12">NULL</text>
+  <text x="50%" y="290" text-anchor="middle" dominant-baseline="middle" class="sub" dx="1">There is nothing here.</text>
+</svg>
